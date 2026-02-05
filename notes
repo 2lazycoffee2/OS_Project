@@ -22,7 +22,7 @@ struct MaStructure {			| var : 	| taille : | adresse en octets :	 |
 En effet, on souhaite avoir une gestion totale de la mémomire.
 
 
-Boschs est un émulateur d'archi x86. Nous utiliserons unn émulateur, il n'est pas sûre que notre OS puisse tourner sur une vraie machine.
+Boschs est un émulateur d'archi x86. Nous utiliserons un émulateur, il n'est pas sûre que notre OS puisse tourner sur une vraie machine.
 
 
 #### BOOTING : ####
@@ -34,15 +34,13 @@ le dernier programme est celui du système d'exploitation.
 #### BIOS : ####
 
 BIOS : Basic Input Output System : petit programme stoqué dans une mémoire sur la carte mère 
-son rôle original est de d'exporter des fonctions de libs pour affficher sur l'écran, lecture du clavier... Mais ojd, ces fonctions dans les OS modernes ne sont plus utilisés. On utilise ojd des drivers qui intéragissent directment avec le matériel.
+son rôle original est d'exporter des fonctions de libs pour affficher sur l'écran, lecture du clavier... Mais ojd, ces fonctions dans les OS modernes ne sont plus utilisés. On utilise ojd des drivers qui intéragissent directment avec le matériel.
 
 #### BOOTLOADER : ####
 GRUB : GRand Unified Bootload
- Le bios passe le relais au programme nommé bootloader, son rôle : nous donner le contrôle.
+Le bios passe le relais au programme nommé bootloader, son rôle : nous donner le contrôle.
 
-
-
-En raison des compatibilités le bootloader est coupé en deux : 
+Pour des raisons de compatibilités le bootloader est coupé en deux : 
 -> transférer le contrôle à la deuxième partie.
 -> transférer le contrôle à L'OS
 
