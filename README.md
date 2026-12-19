@@ -8,4 +8,6 @@ Après être arrivé au chapitre "Writing text" du livre "The little book about 
 
 ![plot](./Images/HelloWorldBoot.png)
 
+À l'aide du logiciel VirtualBox, nous pouvons utiliser l'iso généré et démarrer dessus. 
 Le livre propose d'écrire des fonctions en C pour faciliter la tâche et rendre ce travail plus simple. 
+
